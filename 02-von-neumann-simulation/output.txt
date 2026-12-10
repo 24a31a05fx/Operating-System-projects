@@ -1,0 +1,21 @@
+Von Neumann Architecture Simulation
+-----------------------------------
+
+Fetching instruction from address 0
+Executing instruction: 10
+LOAD 5: ACC = 5
+
+Fetching instruction from address 1
+Executing instruction: 20
+ADD 10: ACC = 15
+
+Fetching instruction from address 2
+Executing instruction: 30
+HALT instruction encountered.
+
+Final CPU State
+---------------
+PC  = 3
+MAR = 2
+MDR = 30
+ACC = 15
