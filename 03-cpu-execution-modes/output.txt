@@ -1,0 +1,15 @@
+CPU Execution Modes Simulation
+--------------------------------
+
+Application started.
+Current Mode: User Mode
+
+Application requests direct hardware access.
+Access Denied! Privileged operation not allowed.
+
+Application requests OS service.
+Switched to Kernel Mode.
+OS performs the privileged operation.
+Returned to User Mode.
+
+Program execution completed.
